@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA Negeri 1 Mataram</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" id="brand-title">SMA Negeri 1 Mataram</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu">☰</button>
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#profil">Profil</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#organisasi">Organisasi</a>
+        <a href="#media">Galeri &amp; Video</a>
+        <a href="#plugins-slot">Fitur Tambahan</a>
+        <a href="#kontak" class="btn-nav">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge" id="hero-badge">Profil Sekolah Mandiri</span>
+          <h1 id="hero-title">SMA Negeri 1 Mataram</h1>
+          <p id="hero-subtitle">Memuat data profil sekolah...</p>
+          <div class="hero-actions">
+            <a href="#organisasi" class="btn-primary">Jelajahi Organisasi</a>
+            <a href="#media" class="btn-secondary">Lihat Galeri &amp; Video</a>
+          </div>
+        </div>
+        <div class="stats-grid" id="stats-grid"></div>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <div class="container">
+        <h2>Profil Singkat</h2>
+        <p id="about-text" class="lead"></p>
+      </div>
+    </section>
+
+    <section id="fasilitas" class="section alt">
+      <div class="container">
+        <h2>Fasilitas Sekolah</h2>
+        <div class="cards-grid" id="facilities-grid"></div>
+      </div>
+    </section>
+
+    <section id="organisasi" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ekstrakurikuler &amp; Organisasi</h2>
+          <div class="filters" id="org-filters"></div>
+        </div>
+        <div class="cards-grid" id="org-grid"></div>
+      </div>
+    </section>
+
+    <section id="media" class="section alt">
+      <div class="container">
+        <h2>Galeri Foto &amp; Video</h2>
+        <div class="media-grid" id="media-grid"></div>
+      </div>
+    </section>
+
+    <!-- Slot mount untuk plugin/fitur tambahan tanpa ubah app.js -->
+    <section id="plugins-slot" class="section">
+      <div class="container" id="plugins-container"></div>
+    </section>
+
+    <section id="kontak" class="section alt">
+      <div class="container contact-box">
+        <div>
+          <h2>Kontak &amp; Lokasi</h2>
+          <p id="contact-address"></p>
+          <p id="contact-hours"></p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <input type="text" id="sender-name" placeholder="Nama lengkap" required />
+          <input type="email" id="sender-email" placeholder="Email aktif" required />
+          <textarea id="sender-message" rows="3" placeholder="Pesan atau pertanyaan..." required></textarea>
+          <button type="submit" class="btn-primary">Kirim Pesan</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span id="footer-text">SMA Negeri 1 Mataram</span>
+      <span>© <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <!-- Urutan wajib: config -> app -> plugins -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/plugins/announcements.js"></script>
+</body>
+</html>
